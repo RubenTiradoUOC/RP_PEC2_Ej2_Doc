@@ -1,0 +1,445 @@
+@prefix : <http://www.example.org/mdr-ivdr#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.example.org/mdr-ivdr#> .
+
+<http://www.example.org/mdr-ivdr#> rdf:type owl:Ontology ;
+                                    owl:versionIRI <http://www.example.org/mdr-ivdr/1.0> ;
+                                    <http://purl.org/dc/terms/created> "2026-01-01"^^xsd:date ;
+                                    <http://purl.org/dc/terms/creator> "Rubén Tirado Gutiérrez" ;
+                                    <http://purl.org/dc/terms/description> "Ontología semántica para modelar dispositivos médicos y dispositivos de diagnóstico in vitro registrados en el entorno regulatorio europeo, incluyendo fabricantes, clases de riesgo, incidentes, riesgos identificados y acciones correctivas de seguridad (FSCA), conforme a los reglamentos MDR e IVDR." ;
+                                    <http://purl.org/dc/terms/modified> "2026-01-01"^^xsd:date ;
+                                    <http://purl.org/dc/terms/title> "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD" ;
+                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdr-ivdr" ;
+                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.example.org/mdr-ivdr#" ;
+                                    rdfs:comment "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD " ;
+                                    rdfs:label "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD" ;
+                                    owl:versionInfo "1.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.example.org/mdr-ivdr#hasManufacturer
+:hasManufacturer rdf:type owl:ObjectProperty ;
+                 owl:inverseOf :isManufacturerOf ;
+                 rdf:type owl:FunctionalProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range :Manufacturer ;
+                 rdfs:comment "Relates a device to its manufacturer." ;
+                 rdfs:label "has manufacturer" .
+
+
+###  http://www.example.org/mdr-ivdr#hasRisk
+:hasRisk rdf:type owl:ObjectProperty ;
+         owl:inverseOf :isRiskOf ;
+         rdfs:domain :Incident ;
+         rdfs:range :Risk ;
+         rdfs:comment "Incident has an associated risk." ;
+         rdfs:label "has risk" .
+
+
+###  http://www.example.org/mdr-ivdr#involvedDevice
+:involvedDevice rdf:type owl:ObjectProperty ;
+                owl:inverseOf :isInvolvedIn ;
+                rdfs:domain :Incident ;
+                rdfs:range :Device ;
+                rdfs:comment "Device involved in an incident." ;
+                rdfs:label "involved device" .
+
+
+###  http://www.example.org/mdr-ivdr#isInvolvedIn
+:isInvolvedIn rdf:type owl:ObjectProperty ;
+              rdfs:domain :Device ;
+              rdfs:range :Incident ;
+              rdfs:comment "Indicates that a device is involved in an incident." ;
+              rdfs:label "is involved in" .
+
+
+###  http://www.example.org/mdr-ivdr#isManufacturerOf
+:isManufacturerOf rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Manufacturer ;
+                  rdfs:range :Device ;
+                  rdfs:comment "Relates a manufacturer to the devices it produces." ;
+                  rdfs:label "is manufacturer of" .
+
+
+###  http://www.example.org/mdr-ivdr#isMitigatedBy
+:isMitigatedBy rdf:type owl:ObjectProperty ;
+               owl:inverseOf :mitigatesIncident ;
+               rdfs:domain :Incident ;
+               rdfs:range :CorrectiveAction ;
+               rdfs:comment "Indicates that an incident is mitigated by a corrective action." ;
+               rdfs:label "is mitigated by" .
+
+
+###  http://www.example.org/mdr-ivdr#isRiskOf
+:isRiskOf rdf:type owl:ObjectProperty ;
+          rdfs:domain :Risk ;
+          rdfs:range :Incident ;
+          rdfs:comment "Indicates that a risk is associated with an incident." ;
+          rdfs:label "is risk of" .
+
+
+###  http://www.example.org/mdr-ivdr#mitigatesIncident
+:mitigatesIncident rdf:type owl:ObjectProperty ;
+                   rdfs:domain :CorrectiveAction ;
+                   rdfs:range :Incident ;
+                   rdfs:comment "Relates a corrective action to the incident it mitigates." ;
+                   rdfs:label "mitigates incident" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.example.org/mdr-ivdr#deviceId
+:deviceId rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Unique identifier of a device." ;
+          rdfs:label "device ID" .
+
+
+###  http://www.example.org/mdr-ivdr#incidentOutcome
+:incidentOutcome rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Incident ;
+                 rdfs:range xsd:string ;
+                 rdfs:comment "Outcome of the incident." ;
+                 rdfs:label "incident outcome" .
+
+
+###  http://www.example.org/mdr-ivdr#isImplantable
+:isImplantable rdf:type owl:DatatypeProperty ;
+               rdfs:domain :Device ;
+               rdfs:range xsd:boolean ;
+               rdfs:comment "Indicates whether the device is implantable." ;
+               rdfs:label "is implantable" .
+
+
+###  http://www.example.org/mdr-ivdr#reportDate
+:reportDate rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:date ;
+            rdfs:comment "Date when the incident was reported." ;
+            rdfs:label "report date" .
+
+
+###  http://www.example.org/mdr-ivdr#riskClass
+:riskClass rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Device ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Regulatory risk classification." ;
+           rdfs:label "risk class" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.example.org/mdr-ivdr#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :Device ;
+              rdfs:comment "Device requiring energy source." ;
+              rdfs:label "Active Device" .
+
+
+###  http://www.example.org/mdr-ivdr#AuthorizedRepresentative
+:AuthorizedRepresentative rdf:type owl:Class ;
+                          rdfs:subClassOf :Stakeholder ;
+                          owl:disjointWith :Manufacturer ;
+                          rdfs:comment "Entity representing manufacturer in EU." ;
+                          rdfs:label "Authorized Representative" .
+
+
+###  http://www.example.org/mdr-ivdr#BiologicalRisk
+:BiologicalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk ;
+                rdfs:comment "Risk related to biological factors." ;
+                rdfs:label "Biological Risk" .
+
+
+###  http://www.example.org/mdr-ivdr#CompetentAuthority
+:CompetentAuthority rdf:type owl:Class ;
+                    rdfs:subClassOf :Stakeholder ;
+                    owl:disjointWith :Manufacturer ;
+                    rdfs:comment "Regulatory authority supervising devices." ;
+                    rdfs:label "Competent Authority" .
+
+
+###  http://www.example.org/mdr-ivdr#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf :RegulatoryEvent ;
+                  rdfs:comment "Field safety corrective action (FSCA)." ;
+                  rdfs:label "Corrective Action" .
+
+
+###  http://www.example.org/mdr-ivdr#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf :MDRConcept ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasManufacturer ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Manufacturer
+                        ] ;
+        owl:disjointWith :Incident ,
+                         :Risk ;
+        rdfs:comment "Medical device registered under MDR or IVDR." ;
+        rdfs:label "Device" .
+
+
+###  http://www.example.org/mdr-ivdr#ElectricalRisk
+:ElectricalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk ;
+                rdfs:comment "Risk related to electrical hazards." ;
+                rdfs:label "Electrical Risk" .
+
+
+###  http://www.example.org/mdr-ivdr#IVDDevice
+:IVDDevice rdf:type owl:Class ;
+           rdfs:subClassOf :Device ;
+           rdfs:comment "In vitro diagnostic device." ;
+           rdfs:label "IVD Device" .
+
+
+###  http://www.example.org/mdr-ivdr#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :Device ;
+                   rdfs:comment "Device intended to be implanted." ;
+                   rdfs:label "Implantable Device" .
+
+
+###  http://www.example.org/mdr-ivdr#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf :RegulatoryEvent ;
+          rdfs:comment "Reported incident involving a device." ;
+          rdfs:label "Incident" .
+
+
+###  http://www.example.org/mdr-ivdr#MDRConcept
+:MDRConcept rdf:type owl:Class ;
+            rdfs:comment "Root class for all ontology concepts." ;
+            rdfs:label "MDR Concept" .
+
+
+###  http://www.example.org/mdr-ivdr#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:subClassOf :Stakeholder ;
+              rdfs:comment "Organization that manufactures a device." ;
+              rdfs:label "Manufacturer" .
+
+
+###  http://www.example.org/mdr-ivdr#MechanicalRisk
+:MechanicalRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk .
+
+
+###  http://www.example.org/mdr-ivdr#NearMiss
+:NearMiss rdf:type owl:Class ;
+          rdfs:subClassOf :Incident ;
+          rdfs:comment "Incident without harm but potential risk." ;
+          rdfs:label "Near Miss" .
+
+
+###  http://www.example.org/mdr-ivdr#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :CorrectiveAction ;
+        rdfs:comment "Removal of device from market." ;
+        rdfs:label "Recall" .
+
+
+###  http://www.example.org/mdr-ivdr#RegulatoryEvent
+:RegulatoryEvent rdf:type owl:Class ;
+                 rdfs:subClassOf :MDRConcept ;
+                 rdfs:comment "Event related to regulatory processes." ;
+                 rdfs:label "Regulatory Event" .
+
+
+###  http://www.example.org/mdr-ivdr#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:subClassOf :MDRConcept ;
+      rdfs:comment "Identified risk associated with device." ;
+      rdfs:label "Risk" .
+
+
+###  http://www.example.org/mdr-ivdr#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :CorrectiveAction ;
+             rdfs:comment "Safety warning issued for device." ;
+             rdfs:label "Safety Alert" .
+
+
+###  http://www.example.org/mdr-ivdr#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :involvedDevice ;
+                                   owl:someValuesFrom :Device
+                                 ] ;
+                 rdfs:comment "Incident with serious consequences." ;
+                 rdfs:label "Serious Incident" .
+
+
+###  http://www.example.org/mdr-ivdr#SoftwareAsDevice
+:SoftwareAsDevice rdf:type owl:Class ;
+                  rdfs:subClassOf :ActiveDevice ;
+                  rdfs:comment "Software functioning as a medical device." ;
+                  rdfs:label "Software as a Device" .
+
+
+###  http://www.example.org/mdr-ivdr#SoftwareRisk
+:SoftwareRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk ;
+              rdfs:comment "Risk related to software malfunction." ;
+              rdfs:label "Software Risk" .
+
+
+###  http://www.example.org/mdr-ivdr#Stakeholder
+:Stakeholder rdf:type owl:Class ;
+             rdfs:subClassOf :MDRConcept ;
+             rdfs:comment "Entity involved in regulatory ecosystem." ;
+             rdfs:label "Stakeholder" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> rdf:type owl:NamedIndividual ;
+                                        owl:sameAs :MedtronicPLC .
+
+
+###  http://www.example.org/mdr-ivdr#MedtronicPLC
+
+###  http://dbpedia.org/resource/Product_recall
+<http://dbpedia.org/resource/Product_recall> rdf:type owl:NamedIndividual ;
+                                             owl:sameAs :Recall01 .
+
+
+###  http://www.example.org/mdr-ivdr#Recall01
+
+###  http://dbpedia.org/resource/Thrombosis
+<http://dbpedia.org/resource/Thrombosis> rdf:type owl:NamedIndividual ;
+                                         owl:sameAs :Thrombosis .
+
+
+###  http://www.example.org/mdr-ivdr#Thrombosis
+
+###  http://www.example.org/mdr-ivdr#HeartMate3
+:HeartMate3 rdf:type owl:NamedIndividual ,
+                     :ImplantableDevice ;
+            :hasManufacturer :MedtronicPLC ;
+            :deviceId "DEV-001" ;
+            :isImplantable "true"^^xsd:boolean ;
+            :riskClass "III" ;
+            rdfs:comment "Implantable cardiac device." ;
+            rdfs:label "HeartMate 3" .
+
+
+###  http://www.example.org/mdr-ivdr#INC001
+:INC001 rdf:type owl:NamedIndividual ,
+                 :SeriousIncident ;
+        :hasRisk :Thrombosis ;
+        :involvedDevice :HeartMate3 ;
+        :incidentOutcome "Serious deterioration" ;
+        :reportDate "2024-01-15"^^xsd:date ;
+        rdfs:comment "Reported serious incident." ;
+        rdfs:label "Incident 001" .
+
+
+###  http://www.example.org/mdr-ivdr#INC002
+:INC002 rdf:type owl:NamedIndividual ,
+                 :NearMiss ;
+        :hasRisk :MechanicalRisk ;
+        :involvedDevice :HeartMate3 ;
+        rdfs:comment "Near miss incident." ;
+        rdfs:label "Incident 002" .
+
+
+###  http://www.example.org/mdr-ivdr#MechanicalRisk
+:MechanicalRisk rdf:type owl:NamedIndividual .
+
+
+###  http://www.example.org/mdr-ivdr#MedtronicPLC
+:MedtronicPLC rdf:type owl:NamedIndividual ,
+                       :Manufacturer ;
+              rdfs:comment "Global medical device manufacturer." ;
+              rdfs:label "Medtronic PLC" .
+
+
+###  http://www.example.org/mdr-ivdr#Recall01
+:Recall01 rdf:type owl:NamedIndividual ,
+                   :Recall ;
+          :mitigatesIncident :INC001 ;
+          rdfs:comment "Product recall action." ;
+          rdfs:label "Recall 01" .
+
+
+###  http://www.example.org/mdr-ivdr#SafetyAlert01
+:SafetyAlert01 rdf:type owl:NamedIndividual ,
+                        :SafetyAlert ;
+               :mitigatesIncident :INC002 ;
+               rdfs:comment "Preventive safety alert." ;
+               rdfs:label "Safety Alert 01" .
+
+
+###  http://www.example.org/mdr-ivdr#Thrombosis
+:Thrombosis rdf:type owl:NamedIndividual ,
+                     :BiologicalRisk ;
+            rdfs:comment "Blood clot risk." ;
+            rdfs:label "Thrombosis" .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+:MechanicalRisk rdfs:comment "Risk related to mechanical failure." ;
+                rdfs:label "Mechanical Risk" .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

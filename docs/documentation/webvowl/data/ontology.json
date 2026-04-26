@@ -1,0 +1,1000 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/2000/01/rdf-schema", "http://www.example.org/mdr-ivdr", "http://www.w3.org/2001/XMLSchema" ],
+    "title" : {
+      "undefined" : "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD"
+    },
+    "iri" : "http://www.example.org/mdr-ivdr#",
+    "version" : "1.0",
+    "author" : [ "Rubén Tirado Gutiérrez" ],
+    "description" : {
+      "undefined" : "Ontología semántica para modelar dispositivos médicos y dispositivos de diagnóstico in vitro registrados en el entorno regulatorio europeo, incluyendo fabricantes, clases de riesgo, incidentes, riesgos identificados y acciones correctivas de seguridad (FSCA), conforme a los reglamentos MDR e IVDR."
+    },
+    "labels" : {
+      "undefined" : "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD"
+    },
+    "comments" : {
+      "undefined" : "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD "
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Rubén Tirado Gutiérrez",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2026-01-01",
+        "type" : "label"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "mdr-ivdr",
+        "type" : "label"
+      } ],
+      "modified" : [ {
+        "identifier" : "modified",
+        "language" : "undefined",
+        "value" : "2026-01-01",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "http://www.example.org/mdr-ivdr#",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "undefined",
+        "value" : "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.example.org/mdr-ivdr#SoftwareAsDevice",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareAsDevice",
+      "undefined" : "Software as a Device"
+    },
+    "comment" : {
+      "undefined" : "Software functioning as a medical device."
+    },
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#SoftwareRisk",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "undefined" : "Software Risk"
+    },
+    "comment" : {
+      "undefined" : "Risk related to software malfunction."
+    },
+    "id" : "2",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#AuthorizedRepresentative",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AuthorizedRepresentative",
+      "undefined" : "Authorized Representative"
+    },
+    "comment" : {
+      "undefined" : "Entity representing manufacturer in EU."
+    },
+    "id" : "7",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#NearMiss",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMiss",
+      "undefined" : "Near Miss"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#INC002",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Near miss incident."
+      },
+      "labels" : {
+        "IRI-based" : "INC002",
+        "undefined" : "Incident 002"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Incident without harm but potential risk."
+    },
+    "id" : "11",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#SeriousIncident",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "undefined" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#INC001",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Reported serious incident."
+      },
+      "labels" : {
+        "IRI-based" : "INC001",
+        "undefined" : "Incident 001"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Incident with serious consequences."
+    },
+    "id" : "22",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Stakeholder",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Stakeholder",
+      "undefined" : "Stakeholder"
+    },
+    "subClasses" : [ "7", "25", "13" ],
+    "comment" : {
+      "undefined" : "Entity involved in regulatory ecosystem."
+    },
+    "id" : "8",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Recall",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "undefined" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#Recall01",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Product recall action."
+      },
+      "labels" : {
+        "IRI-based" : "Recall01",
+        "undefined" : "Recall 01"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Removal of device from market."
+    },
+    "id" : "29",
+    "superClasses" : [ "30" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#MDRConcept",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDRConcept",
+      "undefined" : "MDR Concept"
+    },
+    "subClasses" : [ "35", "3", "8", "6" ],
+    "comment" : {
+      "undefined" : "Root class for all ontology concepts."
+    },
+    "id" : "24"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Manufacturer",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "undefined" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#MedtronicPLC",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Global medical device manufacturer."
+      },
+      "labels" : {
+        "IRI-based" : "MedtronicPLC",
+        "undefined" : "Medtronic PLC"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Organization that manufactures a device."
+    },
+    "id" : "13",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Incident",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "subClasses" : [ "22", "11" ],
+    "comment" : {
+      "undefined" : "Reported incident involving a device."
+    },
+    "id" : "10",
+    "superClasses" : [ "35" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#CompetentAuthority",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "undefined" : "Competent Authority"
+    },
+    "comment" : {
+      "undefined" : "Regulatory authority supervising devices."
+    },
+    "id" : "25",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#RegulatoryEvent",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RegulatoryEvent",
+      "undefined" : "Regulatory Event"
+    },
+    "subClasses" : [ "10", "30" ],
+    "comment" : {
+      "undefined" : "Event related to regulatory processes."
+    },
+    "id" : "35",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#ElectricalRisk",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ElectricalRisk",
+      "undefined" : "Electrical Risk"
+    },
+    "comment" : {
+      "undefined" : "Risk related to electrical hazards."
+    },
+    "id" : "41",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#MechanicalRisk",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MechanicalRisk",
+      "undefined" : "Mechanical Risk"
+    },
+    "comment" : {
+      "undefined" : "Risk related to mechanical failure."
+    },
+    "id" : "37",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Risk",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "undefined" : "Risk"
+    },
+    "subClasses" : [ "2", "41", "37", "27" ],
+    "comment" : {
+      "undefined" : "Identified risk associated with device."
+    },
+    "id" : "3",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#IVDDevice",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDDevice",
+      "undefined" : "IVD Device"
+    },
+    "comment" : {
+      "undefined" : "In vitro diagnostic device."
+    },
+    "id" : "19",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#ActiveDevice",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "undefined" : "Active Device"
+    },
+    "subClasses" : [ "0" ],
+    "comment" : {
+      "undefined" : "Device requiring energy source."
+    },
+    "id" : "1",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "17",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#BiologicalRisk",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BiologicalRisk",
+      "undefined" : "Biological Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#Thrombosis",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Blood clot risk."
+      },
+      "labels" : {
+        "IRI-based" : "Thrombosis",
+        "undefined" : "Thrombosis"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Risk related to biological factors."
+    },
+    "id" : "27",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#ImplantableDevice",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "undefined" : "Implantable Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#HeartMate3",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Implantable cardiac device."
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate3",
+        "undefined" : "HeartMate 3"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Device intended to be implanted."
+    },
+    "id" : "5",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#CorrectiveAction",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "undefined" : "Corrective Action"
+    },
+    "subClasses" : [ "32", "29" ],
+    "comment" : {
+      "undefined" : "Field safety corrective action (FSCA)."
+    },
+    "id" : "30",
+    "superClasses" : [ "35" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#Device",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "undefined" : "Device"
+    },
+    "subClasses" : [ "19", "1", "5" ],
+    "comment" : {
+      "undefined" : "Medical device registered under MDR or IVDR."
+    },
+    "id" : "6",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#SafetyAlert",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "undefined" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.example.org/mdr-ivdr#SafetyAlert01",
+      "baseIri" : "http://www.example.org/mdr-ivdr",
+      "comment" : {
+        "undefined" : "Preventive safety alert."
+      },
+      "labels" : {
+        "IRI-based" : "SafetyAlert01",
+        "undefined" : "Safety Alert 01"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Safety warning issued for device."
+    },
+    "id" : "32",
+    "superClasses" : [ "30" ]
+  } ],
+  "property" : [ {
+    "id" : "4",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "9",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "12",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "16",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "38",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "42",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "21",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "43",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "54",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "55",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "58",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "59",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "62",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "63",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "64",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "6",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "4"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#isInvolvedIn",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "isInvolvedIn",
+      "undefined" : "is involved in"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Indicates that a device is involved in an incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "9"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#isManufacturerOf",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "isManufacturerOf",
+      "undefined" : "is manufacturer of"
+    },
+    "domain" : "13",
+    "comment" : {
+      "undefined" : "Relates a manufacturer to the devices it produces."
+    },
+    "attributes" : [ "object" ],
+    "id" : "12"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#involvedDevice",
+    "inverse" : "9",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "involvedDevice",
+      "undefined" : "involved device"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Device involved in an incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "14"
+  }, {
+    "range" : "6",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "15"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#isImplantable",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "undefined" : "is implantable"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Indicates whether the device is implantable."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "16"
+  }, {
+    "range" : "6",
+    "domain" : "19",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "18"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#hasRisk",
+    "inverse" : "21",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "has risk"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Incident has an associated risk."
+    },
+    "attributes" : [ "object" ],
+    "id" : "20"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "23"
+  }, {
+    "range" : "3",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "26"
+  }, {
+    "range" : "30",
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "28"
+  }, {
+    "range" : "30",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "31"
+  }, {
+    "range" : "3",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "33"
+  }, {
+    "range" : "35",
+    "domain" : "30",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "34"
+  }, {
+    "range" : "3",
+    "domain" : "37",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "36"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#reportDate",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "39",
+    "label" : {
+      "IRI-based" : "reportDate",
+      "undefined" : "report date"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Date when the incident was reported."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "38"
+  }, {
+    "range" : "3",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "40"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#isMitigatedBy",
+    "inverse" : "43",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "isMitigatedBy",
+      "undefined" : "is mitigated by"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Indicates that an incident is mitigated by a corrective action."
+    },
+    "attributes" : [ "object" ],
+    "id" : "42"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#hasManufacturer",
+    "inverse" : "12",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "13",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "undefined" : "has manufacturer"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Relates a device to its manufacturer."
+    },
+    "attributes" : [ "object", "functional" ],
+    "id" : "44"
+  }, {
+    "range" : "10",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "45"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#isRiskOf",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "isRiskOf",
+      "undefined" : "is risk of"
+    },
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Indicates that a risk is associated with an incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "21"
+  }, {
+    "range" : "10",
+    "domain" : "22",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "46"
+  }, {
+    "range" : "35",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "47"
+  }, {
+    "range" : "24",
+    "domain" : "3",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "48"
+  }, {
+    "range" : "24",
+    "domain" : "35",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "49"
+  }, {
+    "range" : "24",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#mitigatesIncident",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "mitigatesIncident",
+      "undefined" : "mitigates incident"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Relates a corrective action to the incident it mitigates."
+    },
+    "attributes" : [ "object" ],
+    "id" : "43"
+  }, {
+    "range" : "24",
+    "domain" : "8",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "51"
+  }, {
+    "range" : "8",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "52"
+  }, {
+    "range" : "8",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "53"
+  }, {
+    "range" : "8",
+    "domain" : "25",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#incidentOutcome",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "incidentOutcome",
+      "undefined" : "incident outcome"
+    },
+    "domain" : "10",
+    "comment" : {
+      "undefined" : "Outcome of the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "55"
+  }, {
+    "range" : "3",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "57"
+  }, {
+    "range" : "10",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#involvedDevice",
+    "inverse" : "9",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "involvedDevice",
+      "undefined" : "involved device"
+    },
+    "domain" : "22",
+    "comment" : {
+      "undefined" : "Device involved in an incident."
+    },
+    "attributes" : [ "object", "someValues" ],
+    "id" : "59"
+  }, {
+    "range" : "13",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "62"
+  }, {
+    "range" : "13",
+    "domain" : "25",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#riskClass",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "riskClass",
+      "undefined" : "risk class"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Regulatory risk classification."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "64"
+  }, {
+    "iri" : "http://www.example.org/mdr-ivdr#deviceId",
+    "baseIri" : "http://www.example.org/mdr-ivdr",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "deviceId",
+      "undefined" : "device ID"
+    },
+    "domain" : "6",
+    "comment" : {
+      "undefined" : "Unique identifier of a device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "65"
+  } ]
+}

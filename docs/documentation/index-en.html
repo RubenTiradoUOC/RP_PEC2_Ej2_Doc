@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="resources/primer.css" media="screen"/>
+<link rel="stylesheet" href="resources/rec.css" media="screen"/>
+<link rel="stylesheet" href="resources/extra.css" media="screen"/>
+<link rel="stylesheet" href="resources/owl.css" media="screen"/>
+<link rel="stylesheet" href="resources/dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)"/>
+<link rel="stylesheet" href="resources/slider.css" media="screen"/>
+<meta name="color-scheme" content="dark light">
+<script type="module" src="resources/dark-mode-toggle.mjs"></script><div class="darkmode">
+	<dark-mode-toggle class="slider"></dark-mode-toggle>
+</div>
+ <title>Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD</title>
+
+
+<!-- SCHEMA.ORG METADATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://www.example.org/mdr-ivdr#","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://www.example.org/mdr-ivdr#","name":"Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD", "headline":"Document describing the ontology http://www.example.org/mdr-ivdr#", "dateReleased":"2026-01-01", "dateModified":"2026-01-01", "version":"1.0", "author":[{"@type":"Person","name":"Rubén Tirado Gutiérrez"}]}</script>
+
+<script src="resources/jquery.js"></script> 
+<script src="resources/marked.min.js"></script> 
+    <script> 
+function loadHash() {
+  jQuery(".markdown").each(function(el){jQuery(this).after(marked.parse(jQuery(this).text())).remove()});
+	var hash = location.hash;
+	if($(hash).offset()!=null){
+	  $('html, body').animate({scrollTop: $(hash).offset().top}, 0);
+}
+	loadTOC();
+}
+function loadTOC(){
+	//process toc dynamically
+	  var t='<h2>Table of contents</h2><ul>';i = 1;j=0;
+	  jQuery(".list").each(function(){
+		if(jQuery(this).is('h2')){
+			if(j>0){
+				t+='</ul>';
+				j=0;
+			}
+			t+= '<li>'+i+'. <a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+			i++;
+		}
+		if(jQuery(this).is('h3')){
+			if(j==0){
+				t+='<ul>';
+			}
+			j++;
+			t+= '<li>'+(i-1)+'.'+j+'. '+'<a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+		}
+	  });
+	  t+='</ul>';
+	  $("#toc").html(t); 
+}
+$(function(){
+    loadHash();
+}); $.fn.ignore = function(sel){
+        return this.clone().find(sel||">*").remove().end();
+ }; 
+   </script> 
+  </head> 
+
+<body>
+<div class="container">
+<div class="head">
+<div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
+<h1>Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD</h1>
+<h2>Release: 2026-01-01</h2>
+
+
+<dl>
+<dt>Modified on: 2026-01-01</dt>
+<dt>This version:</dt>
+<dd><a href="http://www.example.org/mdr-ivdr/1.0">http://www.example.org/mdr-ivdr/1.0</a></dd>
+<dt>Latest version:</dt>
+<dd><a href="http://www.example.org/mdr-ivdr#">http://www.example.org/mdr-ivdr#</a></dd>
+<dt>Revision:</dt>
+<dd>1.0</dd>
+<dt>Authors:</dt>
+<dd>Rubén Tirado Gutiérrez</dd>
+
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="http://insertlicenseURIhere.example.org" target="_blank"><img src="https://img.shields.io/badge/License-license%20name%20goes%20here-blue.svg" alt="http://insertlicenseURIhere.example.org" /></a>
+</dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
+<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
+<dd>Rubén Tirado Gutiérrez. Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD. Revision: 1.0. Retrieved from: http://www.example.org/mdr-ivdr/1.0</dd>
+</dl>
+
+<hr/>
+</div>
+<div class="status">
+<div>
+<span>Ontology Specification Draft</span>
+</div>
+</div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
+This is a placeholder text for the abstract. The abstract should contain a couple of sentences summarizing the ontology and its purpose.</span>
+</div>
+<div id="toc"></div> 
+
+<!--INTRODUCTION SECTION-->
+    <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This is a place holder text for the introduction. The introduction should briefly describe the ontology, its motivation, state of the art and goals.</span>
+<div id="namespacedeclarations">
+<h3 id="ns" class="list">Namespace declarations</h3>
+<div id="ns" align="center">
+<table>
+<caption> <a href="#ns"> Table 1</a>: Namespaces used in the document </caption>
+<tbody>
+<tr><td><b>dcterms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
+<tr><td><b>mdr-ivdr</b></td><td>&lt;http://www.example.org/mdr-ivdr#&gt;</td></tr>
+<tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
+<tr><td><b>rdf</b></td><td>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;</td></tr>
+<tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
+<tr><td><b>resource</b></td><td>&lt;http://dbpedia.org/resource/&gt;</td></tr>
+<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
+<tr><td><b>xml</b></td><td>&lt;http://www.w3.org/XML/1998/namespace&gt;</td></tr>
+<tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+  
+
+<!--OVERVIEW SECTION-->
+    <div id="overview"><h2 id="overv" class="list">Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This ontology has the following classes and properties.</span>
+<h4>Classes</h4>
+<ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#ActiveDevice" title="http://www.example.org/mdr-ivdr#ActiveDevice">Active Device</a>
+   </li>
+   <li>
+      <a href="#AuthorizedRepresentative"
+         title="http://www.example.org/mdr-ivdr#AuthorizedRepresentative">Authorized Representative</a>
+   </li>
+   <li>
+      <a href="#BiologicalRisk" title="http://www.example.org/mdr-ivdr#BiologicalRisk">Biological Risk</a>
+   </li>
+   <li>
+      <a href="#CompetentAuthority"
+         title="http://www.example.org/mdr-ivdr#CompetentAuthority">Competent Authority</a>
+   </li>
+   <li>
+      <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a>
+   </li>
+   <li>
+      <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a>
+   </li>
+   <li>
+      <a href="#ElectricalRisk" title="http://www.example.org/mdr-ivdr#ElectricalRisk">Electrical Risk</a>
+   </li>
+   <li>
+      <a href="#ImplantableDevice"
+         title="http://www.example.org/mdr-ivdr#ImplantableDevice">Implantable Device</a>
+   </li>
+   <li>
+      <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a>
+   </li>
+   <li>
+      <a href="#IVDDevice" title="http://www.example.org/mdr-ivdr#IVDDevice">IVD Device</a>
+   </li>
+   <li>
+      <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a>
+   </li>
+   <li>
+      <a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a>
+   </li>
+   <li>
+      <a href="#MechanicalRisk" title="http://www.example.org/mdr-ivdr#MechanicalRisk">
+         <span>Mechanical Risk</span>
+      </a>
+   </li>
+   <li>
+      <a href="#NearMiss" title="http://www.example.org/mdr-ivdr#NearMiss">Near Miss</a>
+   </li>
+   <li>
+      <a href="#Recall" title="http://www.example.org/mdr-ivdr#Recall">Recall</a>
+   </li>
+   <li>
+      <a href="#RegulatoryEvent" title="http://www.example.org/mdr-ivdr#RegulatoryEvent">Regulatory Event</a>
+   </li>
+   <li>
+      <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a>
+   </li>
+   <li>
+      <a href="#SafetyAlert" title="http://www.example.org/mdr-ivdr#SafetyAlert">Safety Alert</a>
+   </li>
+   <li>
+      <a href="#SeriousIncident" title="http://www.example.org/mdr-ivdr#SeriousIncident">Serious Incident</a>
+   </li>
+   <li>
+      <a href="#SoftwareAsDevice" title="http://www.example.org/mdr-ivdr#SoftwareAsDevice">Software as a Device</a>
+   </li>
+   <li>
+      <a href="#SoftwareRisk" title="http://www.example.org/mdr-ivdr#SoftwareRisk">Software Risk</a>
+   </li>
+   <li>
+      <a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a>
+   </li>
+</ul><h4>Object Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a>
+   </li>
+   <li>
+      <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a>
+   </li>
+   <li>
+      <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a>
+   </li>
+   <li>
+      <a href="#isInvolvedIn" title="http://www.example.org/mdr-ivdr#isInvolvedIn">is involved in</a>
+   </li>
+   <li>
+      <a href="#isManufacturerOf" title="http://www.example.org/mdr-ivdr#isManufacturerOf">is manufacturer of</a>
+   </li>
+   <li>
+      <a href="#isMitigatedBy" title="http://www.example.org/mdr-ivdr#isMitigatedBy">is mitigated by</a>
+   </li>
+   <li>
+      <a href="#isRiskOf" title="http://www.example.org/mdr-ivdr#isRiskOf">is risk of</a>
+   </li>
+   <li>
+      <a href="#mitigatesIncident"
+         title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a>
+   </li>
+</ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#deviceId" title="http://www.example.org/mdr-ivdr#deviceId">device ID</a>
+   </li>
+   <li>
+      <a href="#incidentOutcome" title="http://www.example.org/mdr-ivdr#incidentOutcome">incident outcome</a>
+   </li>
+   <li>
+      <a href="#isImplantable" title="http://www.example.org/mdr-ivdr#isImplantable">is implantable</a>
+   </li>
+   <li>
+      <a href="#reportDate" title="http://www.example.org/mdr-ivdr#reportDate">report date</a>
+   </li>
+   <li>
+      <a href="#riskClass" title="http://www.example.org/mdr-ivdr#riskClass">risk class</a>
+   </li>
+</ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created">
+         <span>created</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/dc/terms/creator" title="http://purl.org/dc/terms/creator">
+         <span>creator</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/dc/terms/description" title="http://purl.org/dc/terms/description">
+         <span>description</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified">
+         <span>modified</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/vocab/vann/preferredNamespacePrefix"
+         title="http://purl.org/vocab/vann/preferredNamespacePrefix">
+         <span>preferred Namespace Prefix</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/vocab/vann/preferredNamespaceUri" title="http://purl.org/vocab/vann/preferredNamespaceUri">
+         <span>preferred Namespace Uri</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://purl.org/dc/terms/title" title="http://purl.org/dc/terms/title">
+         <span>title</span>
+      </a>
+   </li>
+</ul><h4>Named Individuals</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#HeartMate3" title="http://www.example.org/mdr-ivdr#HeartMate3">HeartMate 3</a>
+   </li>
+   <li>
+      <a href="#INC001" title="http://www.example.org/mdr-ivdr#INC001">Incident 001</a>
+   </li>
+   <li>
+      <a href="#INC002" title="http://www.example.org/mdr-ivdr#INC002">Incident 002</a>
+   </li>
+   <li>
+      <a href="#http://dbpedia.org/resource/Medtronic" title="http://dbpedia.org/resource/Medtronic">
+         <span>Medtronic</span>
+      </a>
+   </li>
+   <li>
+      <a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a>
+   </li>
+   <li>
+      <a href="#http://dbpedia.org/resource/Product_recall" title="http://dbpedia.org/resource/Product_recall">
+         <span>Product recall</span>
+      </a>
+   </li>
+   <li>
+      <a href="#Recall01" title="http://www.example.org/mdr-ivdr#Recall01">Recall 01</a>
+   </li>
+   <li>
+      <a href="#SafetyAlert01" title="http://www.example.org/mdr-ivdr#SafetyAlert01">Safety Alert 01</a>
+   </li>
+   <li>
+      <a href="#http://dbpedia.org/resource/Thrombosis" title="http://dbpedia.org/resource/Thrombosis">
+         <span>Thrombosis</span>
+      </a>
+   </li>
+   <li>
+      <a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a>
+   </li>
+</ul><iframe src="webvowl/index.html"></iframe> 
+</div>
+  
+
+<!--DESCRIPTION SECTION-->
+    <div id="description"><h2 id="desc" class="list">Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+
+<span class="markdown">Ontología semántica para modelar dispositivos médicos y dispositivos de diagnóstico in vitro registrados en el entorno regulatorio europeo, incluyendo fabricantes, clases de riesgo, incidentes, riesgos identificados y acciones correctivas de seguridad (FSCA), conforme a los reglamentos MDR e IVDR.</span></div>
+   
+
+<!--CROSSREF SECTION-->
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD.
+<div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#ActiveDevice" title="http://www.example.org/mdr-ivdr#ActiveDevice">Active Device</a></li>
+  <li><a href="#AuthorizedRepresentative" title="http://www.example.org/mdr-ivdr#AuthorizedRepresentative">Authorized Representative</a></li>
+  <li><a href="#BiologicalRisk" title="http://www.example.org/mdr-ivdr#BiologicalRisk">Biological Risk</a></li>
+  <li><a href="#CompetentAuthority" title="http://www.example.org/mdr-ivdr#CompetentAuthority">Competent Authority</a></li>
+  <li><a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a></li>
+  <li><a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a></li>
+  <li><a href="#ElectricalRisk" title="http://www.example.org/mdr-ivdr#ElectricalRisk">Electrical Risk</a></li>
+  <li><a href="#ImplantableDevice" title="http://www.example.org/mdr-ivdr#ImplantableDevice">Implantable Device</a></li>
+  <li><a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a></li>
+  <li><a href="#IVDDevice" title="http://www.example.org/mdr-ivdr#IVDDevice">IVD Device</a></li>
+  <li><a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a></li>
+  <li><a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a></li>
+  <li><a href="#MechanicalRisk" title="http://www.example.org/mdr-ivdr#MechanicalRisk"> <span>Mechanical Risk</span> </a></li>
+  <li><a href="#NearMiss" title="http://www.example.org/mdr-ivdr#NearMiss">Near Miss</a></li>
+  <li><a href="#Recall" title="http://www.example.org/mdr-ivdr#Recall">Recall</a></li>
+  <li><a href="#RegulatoryEvent" title="http://www.example.org/mdr-ivdr#RegulatoryEvent">Regulatory Event</a></li>
+  <li><a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a></li>
+  <li><a href="#SafetyAlert" title="http://www.example.org/mdr-ivdr#SafetyAlert">Safety Alert</a></li>
+  <li><a href="#SeriousIncident" title="http://www.example.org/mdr-ivdr#SeriousIncident">Serious Incident</a></li>
+  <li><a href="#SoftwareAsDevice" title="http://www.example.org/mdr-ivdr#SoftwareAsDevice">Software as a Device</a></li>
+  <li><a href="#SoftwareRisk" title="http://www.example.org/mdr-ivdr#SoftwareRisk">Software Risk</a></li>
+  <li><a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a></li>
+ </ul>
+ <div class="entity" id="ActiveDevice">
+  <h3>Active Device<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#ActiveDevice</p>
+  <div class="comment">
+   <span class="markdown">Device requiring energy source.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#SoftwareAsDevice" title="http://www.example.org/mdr-ivdr#SoftwareAsDevice">Software as a Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="AuthorizedRepresentative">
+  <h3>Authorized Representative<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#AuthorizedRepresentative</p>
+  <div class="comment">
+   <span class="markdown">Entity representing manufacturer in EU.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="BiologicalRisk">
+  <h3>Biological Risk<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#BiologicalRisk</p>
+  <div class="comment">
+   <span class="markdown">Risk related to biological factors.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="CompetentAuthority">
+  <h3>Competent Authority<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#CompetentAuthority</p>
+  <div class="comment">
+   <span class="markdown">Regulatory authority supervising devices.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="CorrectiveAction">
+  <h3>Corrective Action<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#CorrectiveAction</p>
+  <div class="comment">
+   <span class="markdown">Field safety corrective action (FSCA).</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#RegulatoryEvent" title="http://www.example.org/mdr-ivdr#RegulatoryEvent">Regulatory Event</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Recall" title="http://www.example.org/mdr-ivdr#Recall">Recall</a> <sup class="type-c" title="class">c</sup>, <a href="#SafetyAlert" title="http://www.example.org/mdr-ivdr#SafetyAlert">Safety Alert</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#isMitigatedBy" title="http://www.example.org/mdr-ivdr#isMitigatedBy">is mitigated by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Device">
+  <h3>Device<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Device</p>
+  <div class="comment">
+   <span class="markdown">Medical device registered under MDR or IVDR.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#ActiveDevice" title="http://www.example.org/mdr-ivdr#ActiveDevice">Active Device</a> <sup class="type-c" title="class">c</sup>, <a href="#IVDDevice" title="http://www.example.org/mdr-ivdr#IVDDevice">IVD Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ImplantableDevice" title="http://www.example.org/mdr-ivdr#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#deviceId" title="http://www.example.org/mdr-ivdr#deviceId">device ID</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a> <sup class="type-op" title="object property">op</sup>, <a href="#isImplantable" title="http://www.example.org/mdr-ivdr#isImplantable">is implantable</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isInvolvedIn" title="http://www.example.org/mdr-ivdr#isInvolvedIn">is involved in</a> <sup class="type-op" title="object property">op</sup>, <a href="#riskClass" title="http://www.example.org/mdr-ivdr#riskClass">risk class</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a> <sup class="type-op" title="object property">op</sup>, <a href="#isManufacturerOf" title="http://www.example.org/mdr-ivdr#isManufacturerOf">is manufacturer of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>, <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ElectricalRisk">
+  <h3>Electrical Risk<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#ElectricalRisk</p>
+  <div class="comment">
+   <span class="markdown">Risk related to electrical hazards.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ImplantableDevice">
+  <h3>Implantable Device<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#ImplantableDevice</p>
+  <div class="comment">
+   <span class="markdown">Device intended to be implanted.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#HeartMate3" title="http://www.example.org/mdr-ivdr#HeartMate3">HeartMate 3</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Incident">
+  <h3>Incident<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Incident</p>
+  <div class="comment">
+   <span class="markdown">Reported incident involving a device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#RegulatoryEvent" title="http://www.example.org/mdr-ivdr#RegulatoryEvent">Regulatory Event</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#NearMiss" title="http://www.example.org/mdr-ivdr#NearMiss">Near Miss</a> <sup class="type-c" title="class">c</sup>, <a href="#SeriousIncident" title="http://www.example.org/mdr-ivdr#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup>, <a href="#incidentOutcome" title="http://www.example.org/mdr-ivdr#incidentOutcome">incident outcome</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a> <sup class="type-op" title="object property">op</sup>, <a href="#isMitigatedBy" title="http://www.example.org/mdr-ivdr#isMitigatedBy">is mitigated by</a> <sup class="type-op" title="object property">op</sup>, <a href="#reportDate" title="http://www.example.org/mdr-ivdr#reportDate">report date</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#isInvolvedIn" title="http://www.example.org/mdr-ivdr#isInvolvedIn">is involved in</a> <sup class="type-op" title="object property">op</sup>, <a href="#isRiskOf" title="http://www.example.org/mdr-ivdr#isRiskOf">is risk of</a> <sup class="type-op" title="object property">op</sup>, <a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="IVDDevice">
+  <h3>IVD Device<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#IVDDevice</p>
+  <div class="comment">
+   <span class="markdown">In vitro diagnostic device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Manufacturer">
+  <h3>Manufacturer<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Manufacturer</p>
+  <div class="comment">
+   <span class="markdown">Organization that manufactures a device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#isManufacturerOf" title="http://www.example.org/mdr-ivdr#isManufacturerOf">is manufacturer of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#AuthorizedRepresentative" title="http://www.example.org/mdr-ivdr#AuthorizedRepresentative">Authorized Representative</a> <sup class="type-c" title="class">c</sup>, <a href="#CompetentAuthority" title="http://www.example.org/mdr-ivdr#CompetentAuthority">Competent Authority</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="MDRConcept">
+  <h3>MDR Concept<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#MDRConcept</p>
+  <div class="comment">
+   <span class="markdown">Root class for all ontology concepts.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#RegulatoryEvent" title="http://www.example.org/mdr-ivdr#RegulatoryEvent">Regulatory Event</a> <sup class="type-c" title="class">c</sup>, <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#Stakeholder" title="http://www.example.org/mdr-ivdr#Stakeholder">Stakeholder</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="MechanicalRisk">
+  <h3>Mechanical Risk<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#MechanicalRisk</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is also defined as
+   </dt>
+   <dd>
+    named individual
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="NearMiss">
+  <h3>Near Miss<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#NearMiss</p>
+  <div class="comment">
+   <span class="markdown">Incident without harm but potential risk.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#INC002" title="http://www.example.org/mdr-ivdr#INC002">Incident 002</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Recall">
+  <h3>Recall<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Recall</p>
+  <div class="comment">
+   <span class="markdown">Removal of device from market.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#Recall01" title="http://www.example.org/mdr-ivdr#Recall01">Recall 01</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="RegulatoryEvent">
+  <h3>Regulatory Event<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#RegulatoryEvent</p>
+  <div class="comment">
+   <span class="markdown">Event related to regulatory processes.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a> <sup class="type-c" title="class">c</sup>, <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Risk">
+  <h3>Risk<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Risk</p>
+  <div class="comment">
+   <span class="markdown">Identified risk associated with device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#BiologicalRisk" title="http://www.example.org/mdr-ivdr#BiologicalRisk">Biological Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#ElectricalRisk" title="http://www.example.org/mdr-ivdr#ElectricalRisk">Electrical Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#MechanicalRisk" title="http://www.example.org/mdr-ivdr#MechanicalRisk">Mechanical Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#SoftwareRisk" title="http://www.example.org/mdr-ivdr#SoftwareRisk">Software Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#isRiskOf" title="http://www.example.org/mdr-ivdr#isRiskOf">is risk of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SafetyAlert">
+  <h3>Safety Alert<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#SafetyAlert</p>
+  <div class="comment">
+   <span class="markdown">Safety warning issued for device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#SafetyAlert01" title="http://www.example.org/mdr-ivdr#SafetyAlert01">Safety Alert 01</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SeriousIncident">
+  <h3>Serious Incident<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#SeriousIncident</p>
+  <div class="comment">
+   <span class="markdown">Incident with serious consequences.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#INC001" title="http://www.example.org/mdr-ivdr#INC001">Incident 001</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SoftwareAsDevice">
+  <h3>Software as a Device<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#SoftwareAsDevice</p>
+  <div class="comment">
+   <span class="markdown">Software functioning as a medical device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#ActiveDevice" title="http://www.example.org/mdr-ivdr#ActiveDevice">Active Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SoftwareRisk">
+  <h3>Software Risk<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#SoftwareRisk</p>
+  <div class="comment">
+   <span class="markdown">Risk related to software malfunction.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Stakeholder">
+  <h3>Stakeholder<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Stakeholder</p>
+  <div class="comment">
+   <span class="markdown">Entity involved in regulatory ecosystem.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MDRConcept" title="http://www.example.org/mdr-ivdr#MDRConcept">MDR Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#AuthorizedRepresentative" title="http://www.example.org/mdr-ivdr#AuthorizedRepresentative">Authorized Representative</a> <sup class="type-c" title="class">c</sup>, <a href="#CompetentAuthority" title="http://www.example.org/mdr-ivdr#CompetentAuthority">Competent Authority</a> <sup class="type-c" title="class">c</sup>, <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a></li>
+  <li><a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a></li>
+  <li><a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a></li>
+  <li><a href="#isInvolvedIn" title="http://www.example.org/mdr-ivdr#isInvolvedIn">is involved in</a></li>
+  <li><a href="#isManufacturerOf" title="http://www.example.org/mdr-ivdr#isManufacturerOf">is manufacturer of</a></li>
+  <li><a href="#isMitigatedBy" title="http://www.example.org/mdr-ivdr#isMitigatedBy">is mitigated by</a></li>
+  <li><a href="#isRiskOf" title="http://www.example.org/mdr-ivdr#isRiskOf">is risk of</a></li>
+  <li><a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a></li>
+ </ul>
+ <div class="entity" id="hasManufacturer">
+  <h3>has manufacturer<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#hasManufacturer</p>
+  <div class="comment">
+   <span class="markdown">Relates a device to its manufacturer.</span>
+  </div>
+  <div class="description">
+   <p><strong>has characteristics: </strong> functional</p>
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#isManufacturerOf" title="http://www.example.org/mdr-ivdr#isManufacturerOf">is manufacturer of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasRisk">
+  <h3>has risk<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#hasRisk</p>
+  <div class="comment">
+   <span class="markdown">Incident has an associated risk.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#isRiskOf" title="http://www.example.org/mdr-ivdr#isRiskOf">is risk of</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="involvedDevice">
+  <h3>involved device<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#involvedDevice</p>
+  <div class="comment">
+   <span class="markdown">Device involved in an incident.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#isInvolvedIn" title="http://www.example.org/mdr-ivdr#isInvolvedIn">is involved in</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isInvolvedIn">
+  <h3>is involved in<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#isInvolvedIn</p>
+  <div class="comment">
+   <span class="markdown">Indicates that a device is involved in an incident.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isManufacturerOf">
+  <h3>is manufacturer of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#isManufacturerOf</p>
+  <div class="comment">
+   <span class="markdown">Relates a manufacturer to the devices it produces.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isMitigatedBy">
+  <h3>is mitigated by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#isMitigatedBy</p>
+  <div class="comment">
+   <span class="markdown">Indicates that an incident is mitigated by a corrective action.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isRiskOf">
+  <h3>is risk of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#isRiskOf</p>
+  <div class="comment">
+   <span class="markdown">Indicates that a risk is associated with an incident.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Risk" title="http://www.example.org/mdr-ivdr#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="mitigatesIncident">
+  <h3>mitigates incident<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#mitigatesIncident</p>
+  <div class="comment">
+   <span class="markdown">Relates a corrective action to the incident it mitigates.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#CorrectiveAction" title="http://www.example.org/mdr-ivdr#CorrectiveAction">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     is inverse of
+    </dt>
+    <dd>
+     <a href="#isMitigatedBy" title="http://www.example.org/mdr-ivdr#isMitigatedBy">is mitigated by</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#deviceId" title="http://www.example.org/mdr-ivdr#deviceId">device ID</a></li>
+  <li><a href="#incidentOutcome" title="http://www.example.org/mdr-ivdr#incidentOutcome">incident outcome</a></li>
+  <li><a href="#isImplantable" title="http://www.example.org/mdr-ivdr#isImplantable">is implantable</a></li>
+  <li><a href="#reportDate" title="http://www.example.org/mdr-ivdr#reportDate">report date</a></li>
+  <li><a href="#riskClass" title="http://www.example.org/mdr-ivdr#riskClass">risk class</a></li>
+ </ul>
+ <div class="entity" id="deviceId">
+  <h3>device ID<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#deviceId</p>
+  <div class="comment">
+   <span class="markdown">Unique identifier of a device.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="incidentOutcome">
+  <h3>incident outcome<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#incidentOutcome</p>
+  <div class="comment">
+   <span class="markdown">Outcome of the incident.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isImplantable">
+  <h3>is implantable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#isImplantable</p>
+  <div class="comment">
+   <span class="markdown">Indicates whether the device is implantable.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="reportDate">
+  <h3>report date<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#reportDate</p>
+  <div class="comment">
+   <span class="markdown">Date when the incident was reported.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Incident" title="http://www.example.org/mdr-ivdr#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#date" target="_blank" title="http://www.w3.org/2001/XMLSchema#date">date</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="riskClass">
+  <h3>risk class<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#riskClass</p>
+  <div class="comment">
+   <span class="markdown">Regulatory risk classification.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Device" title="http://www.example.org/mdr-ivdr#Device">Device</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="annotationproperties">
+ <h3 id="annotationproperties" class="list">Annotation Properties</h3>
+ <ul class="hlist">
+  <li><a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created"> <span>created</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/creator" title="http://purl.org/dc/terms/creator"> <span>creator</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/description" title="http://purl.org/dc/terms/description"> <span>description</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified"> <span>modified</span> </a></li>
+  <li><a href="#http://purl.org/vocab/vann/preferredNamespacePrefix" title="http://purl.org/vocab/vann/preferredNamespacePrefix"> <span>preferred Namespace Prefix</span> </a></li>
+  <li><a href="#http://purl.org/vocab/vann/preferredNamespaceUri" title="http://purl.org/vocab/vann/preferredNamespaceUri"> <span>preferred Namespace Uri</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/title" title="http://purl.org/dc/terms/title"> <span>title</span> </a></li>
+ </ul>
+ <div class="entity" id="http://purl.org/dc/terms/created">
+  <h3>created<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/created</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/creator">
+  <h3>creator<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/creator</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/description">
+  <h3>description<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/description</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/modified">
+  <h3>modified<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/modified</p>
+ </div>
+ <div class="entity" id="http://purl.org/vocab/vann/preferredNamespacePrefix">
+  <h3>preferred Namespace Prefix<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/vocab/vann/preferredNamespacePrefix</p>
+ </div>
+ <div class="entity" id="http://purl.org/vocab/vann/preferredNamespaceUri">
+  <h3>preferred Namespace Uri<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/vocab/vann/preferredNamespaceUri</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/title">
+  <h3>title<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/title</p>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+ <h3 id="namedindividuals" class="list">Named Individuals</h3>
+ <ul class="hlist">
+  <li><a href="#HeartMate3" title="http://www.example.org/mdr-ivdr#HeartMate3">HeartMate 3</a></li>
+  <li><a href="#INC001" title="http://www.example.org/mdr-ivdr#INC001">Incident 001</a></li>
+  <li><a href="#INC002" title="http://www.example.org/mdr-ivdr#INC002">Incident 002</a></li>
+  <li><a href="#http://dbpedia.org/resource/Medtronic" title="http://dbpedia.org/resource/Medtronic"> <span>Medtronic</span> </a></li>
+  <li><a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a></li>
+  <li><a href="#http://dbpedia.org/resource/Product_recall" title="http://dbpedia.org/resource/Product_recall"> <span>Product recall</span> </a></li>
+  <li><a href="#Recall01" title="http://www.example.org/mdr-ivdr#Recall01">Recall 01</a></li>
+  <li><a href="#SafetyAlert01" title="http://www.example.org/mdr-ivdr#SafetyAlert01">Safety Alert 01</a></li>
+  <li><a href="#http://dbpedia.org/resource/Thrombosis" title="http://dbpedia.org/resource/Thrombosis"> <span>Thrombosis</span> </a></li>
+  <li><a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a></li>
+ </ul>
+ <div class="entity" id="HeartMate3">
+  <h3>HeartMate 3<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#HeartMate3</p>
+  <div class="comment">
+   <span class="markdown">Implantable cardiac device.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#ImplantableDevice" title="http://www.example.org/mdr-ivdr#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#hasManufacturer" title="http://www.example.org/mdr-ivdr#hasManufacturer">has manufacturer</a> <sup class="type-op" title="object property">op</sup> <a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#deviceId" title="http://www.example.org/mdr-ivdr#deviceId">device ID</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"DEV-001"</span>
+   </dd>
+   <dd>
+    <a href="#isImplantable" title="http://www.example.org/mdr-ivdr#isImplantable">is implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#riskClass" title="http://www.example.org/mdr-ivdr#riskClass">risk class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"III"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="INC001">
+  <h3>Incident 001<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#INC001</p>
+  <div class="comment">
+   <span class="markdown">Reported serious incident.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#SeriousIncident" title="http://www.example.org/mdr-ivdr#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup> <a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a> <sup class="type-op" title="object property">op</sup> <a href="#HeartMate3" title="http://www.example.org/mdr-ivdr#HeartMate3">HeartMate 3</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#incidentOutcome" title="http://www.example.org/mdr-ivdr#incidentOutcome">incident outcome</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Serious deterioration"</span>
+   </dd>
+   <dd>
+    <a href="#reportDate" title="http://www.example.org/mdr-ivdr#reportDate">report date</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"2024-01-15"^^<a href="http://www.w3.org/2001/XMLSchema#date" target="_blank" title="http://www.w3.org/2001/XMLSchema#date">date</a> </span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="INC002">
+  <h3>Incident 002<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#INC002</p>
+  <div class="comment">
+   <span class="markdown">Near miss incident.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#NearMiss" title="http://www.example.org/mdr-ivdr#NearMiss">Near Miss</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#hasRisk" title="http://www.example.org/mdr-ivdr#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup> <a href="#MechanicalRisk" title="http://www.example.org/mdr-ivdr#MechanicalRisk">Mechanical Risk</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#involvedDevice" title="http://www.example.org/mdr-ivdr#involvedDevice">involved device</a> <sup class="type-op" title="object property">op</sup> <a href="#HeartMate3" title="http://www.example.org/mdr-ivdr#HeartMate3">HeartMate 3</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://dbpedia.org/resource/Medtronic">
+  <h3>Medtronic<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://dbpedia.org/resource/Medtronic</p>
+  <dl class="description">
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2002/07/owl#sameAs" target="_blank" title="http://www.w3.org/2002/07/owl#sameAs">same As</a> <sup class="type-ep" title="external property">ep</sup> <a href="#MedtronicPLC" title="http://www.example.org/mdr-ivdr#MedtronicPLC">Medtronic PLC</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="MedtronicPLC">
+  <h3>Medtronic PLC<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#MedtronicPLC</p>
+  <div class="comment">
+   <span class="markdown">Global medical device manufacturer.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Manufacturer" title="http://www.example.org/mdr-ivdr#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#http://dbpedia.org/resource/Medtronic" title="http://dbpedia.org/resource/Medtronic">Medtronic</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://dbpedia.org/resource/Product_recall">
+  <h3>Product recall<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://dbpedia.org/resource/Product_recall</p>
+  <dl class="description">
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#Recall01" title="http://www.example.org/mdr-ivdr#Recall01">Recall 01</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2002/07/owl#sameAs" target="_blank" title="http://www.w3.org/2002/07/owl#sameAs">same As</a> <sup class="type-ep" title="external property">ep</sup> <a href="#Recall01" title="http://www.example.org/mdr-ivdr#Recall01">Recall 01</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Recall01">
+  <h3>Recall 01<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Recall01</p>
+  <div class="comment">
+   <span class="markdown">Product recall action.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Recall" title="http://www.example.org/mdr-ivdr#Recall">Recall</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#http://dbpedia.org/resource/Product_recall" title="http://dbpedia.org/resource/Product_recall">Product recall</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a> <sup class="type-op" title="object property">op</sup> <a href="#INC001" title="http://www.example.org/mdr-ivdr#INC001">Incident 001</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SafetyAlert01">
+  <h3>Safety Alert 01<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#SafetyAlert01</p>
+  <div class="comment">
+   <span class="markdown">Preventive safety alert.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#SafetyAlert" title="http://www.example.org/mdr-ivdr#SafetyAlert">Safety Alert</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#mitigatesIncident" title="http://www.example.org/mdr-ivdr#mitigatesIncident">mitigates incident</a> <sup class="type-op" title="object property">op</sup> <a href="#INC002" title="http://www.example.org/mdr-ivdr#INC002">Incident 002</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://dbpedia.org/resource/Thrombosis">
+  <h3>Thrombosis<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://dbpedia.org/resource/Thrombosis</p>
+  <dl class="description">
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2002/07/owl#sameAs" target="_blank" title="http://www.w3.org/2002/07/owl#sameAs">same As</a> <sup class="type-ep" title="external property">ep</sup> <a href="#Thrombosis" title="http://www.example.org/mdr-ivdr#Thrombosis">Thrombosis</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Thrombosis">
+  <h3>Thrombosis<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.example.org/mdr-ivdr#Thrombosis</p>
+  <div class="comment">
+   <span class="markdown">Blood clot risk.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#BiologicalRisk" title="http://www.example.org/mdr-ivdr#BiologicalRisk">Biological Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is same as
+   </dt>
+   <dd>
+    <a href="#http://dbpedia.org/resource/Thrombosis" title="http://dbpedia.org/resource/Thrombosis">Thrombosis</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
+<sup class="type-ep" title="External Properties">ep</sup>: External Properties
+</div>
+</div>
+</div>
+    
+
+<!--REFERENCES SECTION-->
+  <div id="references">
+<h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+Add your references here. It is recommended to have them as a list.</span>
+
+</div>
+<div id="acknowledgments">
+<h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>
+The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
+</div>
+
+
+</div>
+</body>
+</html>

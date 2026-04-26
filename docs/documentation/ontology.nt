@@ -1,0 +1,416 @@
+<http://www.example.org/mdr-ivdr#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.example.org/mdr-ivdr#> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.example.org/mdr-ivdr/1.0> .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/dc/terms/created> "2026-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/dc/terms/creator> "Rubén Tirado Gutiérrez" .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/dc/terms/description> "Ontología semántica para modelar dispositivos médicos y dispositivos de diagnóstico in vitro registrados en el entorno regulatorio europeo, incluyendo fabricantes, clases de riesgo, incidentes, riesgos identificados y acciones correctivas de seguridad (FSCA), conforme a los reglamentos MDR e IVDR." .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/dc/terms/modified> "2026-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/dc/terms/title> "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD" .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdr-ivdr" .
+<http://www.example.org/mdr-ivdr#> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.example.org/mdr-ivdr#" .
+<http://www.example.org/mdr-ivdr#> <http://www.w3.org/2000/01/rdf-schema#comment> "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD " .
+<http://www.example.org/mdr-ivdr#> <http://www.w3.org/2000/01/rdf-schema#label> "Ontología del Catálogo Europeo de Dispositivos Médicos de Alto Riesgo e IVD" .
+<http://www.example.org/mdr-ivdr#> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/mdr-ivdr#hasManufacturer
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.example.org/mdr-ivdr#isManufacturerOf> .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Manufacturer> .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its manufacturer." .
+<http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer" .
+# 
+# http://www.example.org/mdr-ivdr#hasRisk
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.example.org/mdr-ivdr#isRiskOf> .
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident has an associated risk." .
+<http://www.example.org/mdr-ivdr#hasRisk> <http://www.w3.org/2000/01/rdf-schema#label> "has risk" .
+# 
+# http://www.example.org/mdr-ivdr#involvedDevice
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.example.org/mdr-ivdr#isInvolvedIn> .
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device involved in an incident." .
+<http://www.example.org/mdr-ivdr#involvedDevice> <http://www.w3.org/2000/01/rdf-schema#label> "involved device" .
+# 
+# http://www.example.org/mdr-ivdr#isInvolvedIn
+<http://www.example.org/mdr-ivdr#isInvolvedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#isInvolvedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#isInvolvedIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#isInvolvedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates that a device is involved in an incident." .
+<http://www.example.org/mdr-ivdr#isInvolvedIn> <http://www.w3.org/2000/01/rdf-schema#label> "is involved in" .
+# 
+# http://www.example.org/mdr-ivdr#isManufacturerOf
+<http://www.example.org/mdr-ivdr#isManufacturerOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#isManufacturerOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Manufacturer> .
+<http://www.example.org/mdr-ivdr#isManufacturerOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#isManufacturerOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a manufacturer to the devices it produces." .
+<http://www.example.org/mdr-ivdr#isManufacturerOf> <http://www.w3.org/2000/01/rdf-schema#label> "is manufacturer of" .
+# 
+# http://www.example.org/mdr-ivdr#isMitigatedBy
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.example.org/mdr-ivdr#mitigatesIncident> .
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#CorrectiveAction> .
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates that an incident is mitigated by a corrective action." .
+<http://www.example.org/mdr-ivdr#isMitigatedBy> <http://www.w3.org/2000/01/rdf-schema#label> "is mitigated by" .
+# 
+# http://www.example.org/mdr-ivdr#isRiskOf
+<http://www.example.org/mdr-ivdr#isRiskOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#isRiskOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#isRiskOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#isRiskOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates that a risk is associated with an incident." .
+<http://www.example.org/mdr-ivdr#isRiskOf> <http://www.w3.org/2000/01/rdf-schema#label> "is risk of" .
+# 
+# http://www.example.org/mdr-ivdr#mitigatesIncident
+<http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#CorrectiveAction> .
+<http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to the incident it mitigates." .
+<http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.w3.org/2000/01/rdf-schema#label> "mitigates incident" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/mdr-ivdr#deviceId
+<http://www.example.org/mdr-ivdr#deviceId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/mdr-ivdr#deviceId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#deviceId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/mdr-ivdr#deviceId> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique identifier of a device." .
+<http://www.example.org/mdr-ivdr#deviceId> <http://www.w3.org/2000/01/rdf-schema#label> "device ID" .
+# 
+# http://www.example.org/mdr-ivdr#incidentOutcome
+<http://www.example.org/mdr-ivdr#incidentOutcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/mdr-ivdr#incidentOutcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#incidentOutcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/mdr-ivdr#incidentOutcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Outcome of the incident." .
+<http://www.example.org/mdr-ivdr#incidentOutcome> <http://www.w3.org/2000/01/rdf-schema#label> "incident outcome" .
+# 
+# http://www.example.org/mdr-ivdr#isImplantable
+<http://www.example.org/mdr-ivdr#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/mdr-ivdr#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/mdr-ivdr#isImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is implantable." .
+<http://www.example.org/mdr-ivdr#isImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "is implantable" .
+# 
+# http://www.example.org/mdr-ivdr#reportDate
+<http://www.example.org/mdr-ivdr#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/mdr-ivdr#reportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#reportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/mdr-ivdr#reportDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date when the incident was reported." .
+<http://www.example.org/mdr-ivdr#reportDate> <http://www.w3.org/2000/01/rdf-schema#label> "report date" .
+# 
+# http://www.example.org/mdr-ivdr#riskClass
+<http://www.example.org/mdr-ivdr#riskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.example.org/mdr-ivdr#riskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#riskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.example.org/mdr-ivdr#riskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory risk classification." .
+<http://www.example.org/mdr-ivdr#riskClass> <http://www.w3.org/2000/01/rdf-schema#label> "risk class" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.example.org/mdr-ivdr#ActiveDevice
+<http://www.example.org/mdr-ivdr#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device requiring energy source." .
+<http://www.example.org/mdr-ivdr#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device" .
+# 
+# http://www.example.org/mdr-ivdr#AuthorizedRepresentative
+<http://www.example.org/mdr-ivdr#AuthorizedRepresentative> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#AuthorizedRepresentative> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Stakeholder> .
+<http://www.example.org/mdr-ivdr#AuthorizedRepresentative> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/mdr-ivdr#Manufacturer> .
+<http://www.example.org/mdr-ivdr#AuthorizedRepresentative> <http://www.w3.org/2000/01/rdf-schema#comment> "Entity representing manufacturer in EU." .
+<http://www.example.org/mdr-ivdr#AuthorizedRepresentative> <http://www.w3.org/2000/01/rdf-schema#label> "Authorized Representative" .
+# 
+# http://www.example.org/mdr-ivdr#BiologicalRisk
+<http://www.example.org/mdr-ivdr#BiologicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk related to biological factors." .
+<http://www.example.org/mdr-ivdr#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Biological Risk" .
+# 
+# http://www.example.org/mdr-ivdr#CompetentAuthority
+<http://www.example.org/mdr-ivdr#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Stakeholder> .
+<http://www.example.org/mdr-ivdr#CompetentAuthority> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/mdr-ivdr#Manufacturer> .
+<http://www.example.org/mdr-ivdr#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory authority supervising devices." .
+<http://www.example.org/mdr-ivdr#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "Competent Authority" .
+# 
+# http://www.example.org/mdr-ivdr#CorrectiveAction
+<http://www.example.org/mdr-ivdr#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#RegulatoryEvent> .
+<http://www.example.org/mdr-ivdr#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "Field safety corrective action (FSCA)." .
+<http://www.example.org/mdr-ivdr#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action" .
+# 
+# http://www.example.org/mdr-ivdr#Device
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#MDRConcept> .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.example.org/mdr-ivdr#Manufacturer> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/mdr-ivdr#hasManufacturer> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device registered under MDR or IVDR." .
+<http://www.example.org/mdr-ivdr#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device" .
+# 
+# http://www.example.org/mdr-ivdr#ElectricalRisk
+<http://www.example.org/mdr-ivdr#ElectricalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#ElectricalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#ElectricalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk related to electrical hazards." .
+<http://www.example.org/mdr-ivdr#ElectricalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Electrical Risk" .
+# 
+# http://www.example.org/mdr-ivdr#IVDDevice
+<http://www.example.org/mdr-ivdr#IVDDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#IVDDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#IVDDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "In vitro diagnostic device." .
+<http://www.example.org/mdr-ivdr#IVDDevice> <http://www.w3.org/2000/01/rdf-schema#label> "IVD Device" .
+# 
+# http://www.example.org/mdr-ivdr#ImplantableDevice
+<http://www.example.org/mdr-ivdr#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Device> .
+<http://www.example.org/mdr-ivdr#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device intended to be implanted." .
+<http://www.example.org/mdr-ivdr#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device" .
+# 
+# http://www.example.org/mdr-ivdr#Incident
+<http://www.example.org/mdr-ivdr#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#RegulatoryEvent> .
+<http://www.example.org/mdr-ivdr#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Reported incident involving a device." .
+<http://www.example.org/mdr-ivdr#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident" .
+# 
+# http://www.example.org/mdr-ivdr#MDRConcept
+<http://www.example.org/mdr-ivdr#MDRConcept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#MDRConcept> <http://www.w3.org/2000/01/rdf-schema#comment> "Root class for all ontology concepts." .
+<http://www.example.org/mdr-ivdr#MDRConcept> <http://www.w3.org/2000/01/rdf-schema#label> "MDR Concept" .
+# 
+# http://www.example.org/mdr-ivdr#Manufacturer
+<http://www.example.org/mdr-ivdr#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Stakeholder> .
+<http://www.example.org/mdr-ivdr#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Organization that manufactures a device." .
+<http://www.example.org/mdr-ivdr#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer" .
+# 
+# http://www.example.org/mdr-ivdr#MechanicalRisk
+<http://www.example.org/mdr-ivdr#MechanicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#MechanicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Risk> .
+# 
+# http://www.example.org/mdr-ivdr#NearMiss
+<http://www.example.org/mdr-ivdr#NearMiss> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#NearMiss> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#NearMiss> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident without harm but potential risk." .
+<http://www.example.org/mdr-ivdr#NearMiss> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss" .
+# 
+# http://www.example.org/mdr-ivdr#Recall
+<http://www.example.org/mdr-ivdr#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#CorrectiveAction> .
+<http://www.example.org/mdr-ivdr#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "Removal of device from market." .
+<http://www.example.org/mdr-ivdr#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall" .
+# 
+# http://www.example.org/mdr-ivdr#RegulatoryEvent
+<http://www.example.org/mdr-ivdr#RegulatoryEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#RegulatoryEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#MDRConcept> .
+<http://www.example.org/mdr-ivdr#RegulatoryEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "Event related to regulatory processes." .
+<http://www.example.org/mdr-ivdr#RegulatoryEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory Event" .
+# 
+# http://www.example.org/mdr-ivdr#Risk
+<http://www.example.org/mdr-ivdr#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#MDRConcept> .
+<http://www.example.org/mdr-ivdr#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "Identified risk associated with device." .
+<http://www.example.org/mdr-ivdr#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk" .
+# 
+# http://www.example.org/mdr-ivdr#SafetyAlert
+<http://www.example.org/mdr-ivdr#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#CorrectiveAction> .
+<http://www.example.org/mdr-ivdr#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "Safety warning issued for device." .
+<http://www.example.org/mdr-ivdr#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert" .
+# 
+# http://www.example.org/mdr-ivdr#SeriousIncident
+<http://www.example.org/mdr-ivdr#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Incident> .
+<http://www.example.org/mdr-ivdr#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.example.org/mdr-ivdr#Device> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.example.org/mdr-ivdr#involvedDevice> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.example.org/mdr-ivdr#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident with serious consequences." .
+<http://www.example.org/mdr-ivdr#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident" .
+# 
+# http://www.example.org/mdr-ivdr#SoftwareAsDevice
+<http://www.example.org/mdr-ivdr#SoftwareAsDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#SoftwareAsDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#ActiveDevice> .
+<http://www.example.org/mdr-ivdr#SoftwareAsDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Software functioning as a medical device." .
+<http://www.example.org/mdr-ivdr#SoftwareAsDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Software as a Device" .
+# 
+# http://www.example.org/mdr-ivdr#SoftwareRisk
+<http://www.example.org/mdr-ivdr#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#Risk> .
+<http://www.example.org/mdr-ivdr#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk related to software malfunction." .
+<http://www.example.org/mdr-ivdr#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk" .
+# 
+# http://www.example.org/mdr-ivdr#Stakeholder
+<http://www.example.org/mdr-ivdr#Stakeholder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.example.org/mdr-ivdr#Stakeholder> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.example.org/mdr-ivdr#MDRConcept> .
+<http://www.example.org/mdr-ivdr#Stakeholder> <http://www.w3.org/2000/01/rdf-schema#comment> "Entity involved in regulatory ecosystem." .
+<http://www.example.org/mdr-ivdr#Stakeholder> <http://www.w3.org/2000/01/rdf-schema#label> "Stakeholder" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/mdr-ivdr#MedtronicPLC> .
+# 
+# http://www.example.org/mdr-ivdr#MedtronicPLC
+# 
+# http://dbpedia.org/resource/Product_recall
+<http://dbpedia.org/resource/Product_recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Product_recall> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/mdr-ivdr#Recall01> .
+# 
+# http://www.example.org/mdr-ivdr#Recall01
+# 
+# http://dbpedia.org/resource/Thrombosis
+<http://dbpedia.org/resource/Thrombosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Thrombosis> <http://www.w3.org/2002/07/owl#sameAs> <http://www.example.org/mdr-ivdr#Thrombosis> .
+# 
+# http://www.example.org/mdr-ivdr#Thrombosis
+# 
+# http://www.example.org/mdr-ivdr#HeartMate3
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#ImplantableDevice> .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.example.org/mdr-ivdr#hasManufacturer> <http://www.example.org/mdr-ivdr#MedtronicPLC> .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.example.org/mdr-ivdr#deviceId> "DEV-001" .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.example.org/mdr-ivdr#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.example.org/mdr-ivdr#riskClass> "III" .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.w3.org/2000/01/rdf-schema#comment> "Implantable cardiac device." .
+<http://www.example.org/mdr-ivdr#HeartMate3> <http://www.w3.org/2000/01/rdf-schema#label> "HeartMate 3" .
+# 
+# http://www.example.org/mdr-ivdr#INC001
+<http://www.example.org/mdr-ivdr#INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#SeriousIncident> .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.example.org/mdr-ivdr#hasRisk> <http://www.example.org/mdr-ivdr#Thrombosis> .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.example.org/mdr-ivdr#involvedDevice> <http://www.example.org/mdr-ivdr#HeartMate3> .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.example.org/mdr-ivdr#incidentOutcome> "Serious deterioration" .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.example.org/mdr-ivdr#reportDate> "2024-01-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.w3.org/2000/01/rdf-schema#comment> "Reported serious incident." .
+<http://www.example.org/mdr-ivdr#INC001> <http://www.w3.org/2000/01/rdf-schema#label> "Incident 001" .
+# 
+# http://www.example.org/mdr-ivdr#INC002
+<http://www.example.org/mdr-ivdr#INC002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#INC002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#NearMiss> .
+<http://www.example.org/mdr-ivdr#INC002> <http://www.example.org/mdr-ivdr#hasRisk> <http://www.example.org/mdr-ivdr#MechanicalRisk> .
+<http://www.example.org/mdr-ivdr#INC002> <http://www.example.org/mdr-ivdr#involvedDevice> <http://www.example.org/mdr-ivdr#HeartMate3> .
+<http://www.example.org/mdr-ivdr#INC002> <http://www.w3.org/2000/01/rdf-schema#comment> "Near miss incident." .
+<http://www.example.org/mdr-ivdr#INC002> <http://www.w3.org/2000/01/rdf-schema#label> "Incident 002" .
+# 
+# http://www.example.org/mdr-ivdr#MechanicalRisk
+<http://www.example.org/mdr-ivdr#MechanicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://www.example.org/mdr-ivdr#MedtronicPLC
+<http://www.example.org/mdr-ivdr#MedtronicPLC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#MedtronicPLC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#Manufacturer> .
+<http://www.example.org/mdr-ivdr#MedtronicPLC> <http://www.w3.org/2000/01/rdf-schema#comment> "Global medical device manufacturer." .
+<http://www.example.org/mdr-ivdr#MedtronicPLC> <http://www.w3.org/2000/01/rdf-schema#label> "Medtronic PLC" .
+# 
+# http://www.example.org/mdr-ivdr#Recall01
+<http://www.example.org/mdr-ivdr#Recall01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#Recall01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#Recall> .
+<http://www.example.org/mdr-ivdr#Recall01> <http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.example.org/mdr-ivdr#INC001> .
+<http://www.example.org/mdr-ivdr#Recall01> <http://www.w3.org/2000/01/rdf-schema#comment> "Product recall action." .
+<http://www.example.org/mdr-ivdr#Recall01> <http://www.w3.org/2000/01/rdf-schema#label> "Recall 01" .
+# 
+# http://www.example.org/mdr-ivdr#SafetyAlert01
+<http://www.example.org/mdr-ivdr#SafetyAlert01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#SafetyAlert01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#SafetyAlert> .
+<http://www.example.org/mdr-ivdr#SafetyAlert01> <http://www.example.org/mdr-ivdr#mitigatesIncident> <http://www.example.org/mdr-ivdr#INC002> .
+<http://www.example.org/mdr-ivdr#SafetyAlert01> <http://www.w3.org/2000/01/rdf-schema#comment> "Preventive safety alert." .
+<http://www.example.org/mdr-ivdr#SafetyAlert01> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert 01" .
+# 
+# http://www.example.org/mdr-ivdr#Thrombosis
+<http://www.example.org/mdr-ivdr#Thrombosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.example.org/mdr-ivdr#Thrombosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/mdr-ivdr#BiologicalRisk> .
+<http://www.example.org/mdr-ivdr#Thrombosis> <http://www.w3.org/2000/01/rdf-schema#comment> "Blood clot risk." .
+<http://www.example.org/mdr-ivdr#Thrombosis> <http://www.w3.org/2000/01/rdf-schema#label> "Thrombosis" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Annotations
+# #
+# #################################################################
+# 
+# 
+<http://www.example.org/mdr-ivdr#MechanicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk related to mechanical failure." .
+<http://www.example.org/mdr-ivdr#MechanicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Mechanical Risk" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
